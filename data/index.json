@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-04T20:54:00Z",
+ "updated": "2026-12-05T07:50:17Z",
  "items": [
+  {
+   "id": "jobhunt-20261205-075017-senior-software-engineer-net-developer",
+   "kind": "jobhunt",
+   "title": "senior software engineer, .net developer",
+   "when": "2026-12-05T07:50:17Z",
+   "file": "data/jobhunt/jobhunt-20261205-075017-senior-software-engineer-net-developer.enc",
+   "bytes": 1443134,
+   "meta": {
+    "jobs": "563",
+    "countries": "IN,DE,NL,ES,FI,AU,JP,TH",
+    "experience": "4",
+    "days": "1",
+    "hours": "",
+    "window_hours": "24",
+    "platforms_asked": "",
+    "platforms": "linkedin,seek,xing,arbeitnow,duunitori,tecnoempleo,infojobs,wellfound,tokyodev,japandev,daijob,wantedly,jobthai,themuse,landingjobs,relocateme,instahyre,remotive,remoteok,jobicy,workingnomads",
+    "jobs_file": "data/jobhunt/jobhunt-20261205-075017-senior-software-engineer-net-developer.jobs.enc"
+   }
+  },
   {
    "id": "jobhunt-20261204-205359-senior-software-engineer-net-developer",
    "kind": "jobhunt",
@@ -189,25 +208,6 @@
     "platforms_asked": "",
     "platforms": "linkedin,seek,xing,arbeitnow,duunitori,tecnoempleo,infojobs,wellfound,tokyodev,japandev,daijob,wantedly,jobthai,themuse,landingjobs,relocateme,instahyre,remotive,remoteok,jobicy,workingnomads",
     "jobs_file": "data/jobhunt/jobhunt-20261128-075237-senior-software-engineer-net-developer.jobs.enc"
-   }
-  },
-  {
-   "id": "jobhunt-20261127-212047-senior-software-engineer-net-developer",
-   "kind": "jobhunt",
-   "title": "senior software engineer, .net developer",
-   "when": "2026-11-27T21:20:47Z",
-   "file": "data/jobhunt/jobhunt-20261127-212047-senior-software-engineer-net-developer.enc",
-   "bytes": 1403136,
-   "meta": {
-    "jobs": "649",
-    "countries": "IN,DE,NL,ES,FI,AU,JP,TH",
-    "experience": "4",
-    "days": "1",
-    "hours": "",
-    "window_hours": "24",
-    "platforms_asked": "",
-    "platforms": "linkedin,seek,xing,arbeitnow,duunitori,tecnoempleo,infojobs,wellfound,tokyodev,japandev,daijob,wantedly,jobthai,themuse,landingjobs,relocateme,instahyre,remotive,remoteok,jobicy,workingnomads",
-    "jobs_file": "data/jobhunt/jobhunt-20261127-212047-senior-software-engineer-net-developer.jobs.enc"
    }
   }
  ]
