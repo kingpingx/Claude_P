@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-21T15:27:29Z",
+ "updated": "2026-12-22T00:39:28Z",
  "items": [
+  {
+   "id": "jobhunt-20261222-003927-senior-software-engineer-net-developer",
+   "kind": "jobhunt",
+   "title": "senior software engineer, .net developer",
+   "when": "2026-12-22T00:39:27Z",
+   "file": "data/jobhunt/jobhunt-20261222-003927-senior-software-engineer-net-developer.enc",
+   "bytes": 1128721,
+   "meta": {
+    "jobs": "501",
+    "countries": "IN,DE,NL,ES,FI,AU,JP,TH",
+    "experience": "4",
+    "days": "1",
+    "hours": "",
+    "window_hours": "24",
+    "platforms_asked": "",
+    "platforms": "linkedin,seek,xing,arbeitnow,duunitori,tecnoempleo,infojobs,wellfound,tokyodev,japandev,daijob,wantedly,jobthai,themuse,landingjobs,relocateme,instahyre,remotive,remoteok,jobicy,workingnomads",
+    "jobs_file": "data/jobhunt/jobhunt-20261222-003927-senior-software-engineer-net-developer.jobs.enc"
+   }
+  },
   {
    "id": "jobhunt-20261221-152729-senior-software-engineer-net-developer",
    "kind": "jobhunt",
